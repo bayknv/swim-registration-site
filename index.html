@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ГЛУБИНА — запись на тренировки по плаванию, Астана</title>
+<meta name="description" content="Групповые тренировки по плаванию в Астане: взрослые, дети 7–10 лет, техника и спортивная группа. Выберите тренировку и запишитесь за минуту.">
+<meta name="theme-color" content="#05080F">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ── Навигация ─────────────────────────────────────────────────────── -->
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="ГЛУБИНА — на главную">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="9" stroke="rgba(255,255,255,.22)"/>
+        <path d="M7 11.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round"/>
+        <path d="M7 16.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+        <path d="M7 21.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".28"/>
+      </svg>
+      <span id="brand-name">ГЛУБИНА</span>
+    </a>
+    <nav class="nav__links" aria-label="Разделы">
+      <a href="#method">Как проходит</a>
+      <a href="#groups">Группы</a>
+      <a href="#booking">Расписание</a>
+      <a href="#payment">Оплата</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="#booking" class="btn btn--primary btn--sm">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ── Hero с 3D-водой ─────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <div class="hero__body">
+        <span class="eyebrow">Астана · групповые тренировки</span>
+        <h1>Плавание, в котором видно <em>прогресс</em></h1>
+        <p class="hero__lead">
+          Малые группы для взрослых и детей. Техника, объём, разбор ошибок —
+          и результат, который видно на секундомере, а не на словах.
+        </p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--primary">Выбрать тренировку <span class="arw" aria-hidden="true">→</span></a>
+          <a href="#method" class="btn btn--ghost">Как проходит занятие</a>
+        </div>
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><div class="stat__n mono" data-count="12" data-suffix=" лет">12 лет</div><div class="stat__l">тренерского стажа</div></div>
+        <div class="stat"><div class="stat__n mono" data-count="400" data-suffix="+">400+</div><div class="stat__l">пловцов прошли группы</div></div>
+        <div class="stat"><div class="stat__n mono" data-count="4">4</div><div class="stat__l">группы по уровню</div></div>
+        <div class="stat"><div class="stat__n mono" data-count="10" data-prefix="до ">до 10</div><div class="stat__l">человек в группе</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Метод ───────────────────────────────────────────────────────── -->
+  <section class="section" id="method">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Метод</span>
+          <h2>Три части каждой тренировки</h2>
+        </div>
+        <p>Ничего лишнего: разминка, вода с конкретной задачей и разбор. Вы всегда знаете, что делаете и зачем.</p>
+      </div>
+      <div class="method">
+        <article class="method__card reveal">
+          <div class="method__n">01</div>
+          <h3>Суша</h3>
+          <p>Мобильность, активация плеч и кора. Без разминки в воду не заходим — это первое, что защищает от травм.</p>
+          <span class="method__time">15 минут</span>
+        </article>
+        <article class="method__card reveal" style="--d:90ms">
+          <div class="method__n">02</div>
+          <h3>Вода</h3>
+          <p>Технический блок с упражнениями, затем объём. Каждое задание — с понятной целью и счётом.</p>
+          <span class="method__time">45–60 минут</span>
+        </article>
+        <article class="method__card reveal" style="--d:180ms">
+          <div class="method__n">03</div>
+          <h3>Разбор</h3>
+          <p>Смотрим ошибки, при необходимости снимаем на видео и даём задание до следующей тренировки.</p>
+          <span class="method__time">5–10 минут</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Группы ──────────────────────────────────────────────────────── -->
+  <section class="section section--tight" id="groups">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Группы</span>
+          <h2>Выберите свою</h2>
+        </div>
+        <p>Четыре группы по уровню и возрасту. Если не уверены, куда идти, — начните со старта: тренер переведёт выше, когда будете готовы.</p>
+      </div>
+      <div class="groups" id="groups-grid"><!-- карточки групп собираются в app.js --></div>
+    </div>
+  </section>
+
+  <!-- ── Запись ──────────────────────────────────────────────────────── -->
+  <section class="section" id="booking">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Расписание</span>
+          <h2>Запись на тренировку</h2>
+        </div>
+        <p>Выберите группу и время, оставьте имя и телефон. Место закрепляется после оплаты в Kaspi.</p>
+      </div>
+
+      <!-- Шаги 1–2 -->
+      <div id="book-flow">
+        <div class="steps" id="steps">
+          <div class="step is-active" data-step="1"><span class="step__n">1</span><span>Тренировка</span></div>
+          <div class="step__sep"></div>
+          <div class="step" data-step="2"><span class="step__n">2</span><span>Ваши данные</span></div>
+          <div class="step__sep"></div>
+          <div class="step" data-step="3"><span class="step__n">3</span><span>Оплата</span></div>
+        </div>
+
+        <div class="booking">
+          <div>
+            <!-- Шаг 1 -->
+            <div id="step-choose">
+              <div class="gtabs" id="group-tabs" role="tablist" aria-label="Группы"></div>
+              <div class="sessions" id="sessions" aria-live="polite"></div>
+              <button class="more" id="more-sessions" type="button">Показать все даты</button>
+            </div>
+
+            <!-- Шаг 2 -->
+            <form class="form" id="step-details" hidden novalidate>
+              <div class="field" id="f-name">
+                <label for="name">Имя и фамилия</label>
+                <input class="input" id="name" name="name" type="text" autocomplete="name"
+                       placeholder="Айгерим Смагулова" required>
+                <div class="err" id="e-name">Укажите имя — тренер должен знать, кого ждать.</div>
+              </div>
+              <div class="field" id="f-phone">
+                <label for="phone">Телефон (WhatsApp)</label>
+                <div class="phone">
+                  <span>+7</span>
+                  <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+                         placeholder="700 000 00 00" required>
+                </div>
+                <div class="err" id="e-phone">Введите номер полностью: 10 цифр после +7.</div>
+              </div>
+              <div class="field">
+                <label for="comment">Комментарий — необязательно</label>
+                <textarea class="input" id="comment" name="comment" rows="3"
+                          placeholder="Умею плавать, но не дышу в сторону. Хочу в группу техники."></textarea>
+              </div>
+              <label class="check">
+                <input type="checkbox" id="consent" required>
+                <span>Согласен(на) на обработку данных и получение сообщений от тренера в WhatsApp.</span>
+              </label>
+              <div class="err" id="e-consent">Без согласия мы не можем принять заявку.</div>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
+                <button class="btn btn--primary" type="submit" id="submit-btn">Записаться</button>
+                <button class="btn btn--ghost" type="button" id="back-btn">Назад</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Панель с выбранной тренировкой -->
+          <aside class="panel" id="summary" aria-live="polite">
+            <div class="panel__sum" id="summary-rows">
+              <div class="sumrow"><span>Тренировка</span><b>не выбрана</b></div>
+            </div>
+            <div class="panel__total"><span>К оплате</span><b class="mono" id="summary-price">—</b></div>
+            <p class="panel__hint">Цена указана за месяц занятий в группе. Первое занятие можно посетить пробным — скажите об этом тренеру в комментарии.</p>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Шаг 3: подтверждение -->
+      <div class="confirm" id="book-done" hidden>
+        <div class="confirm__head">
+          <div class="tick" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                 stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+          </div>
+          <h2>Вы записаны</h2>
+          <p class="confirm__sub" id="confirm-sub">Осталось оплатить — тренер увидит вашу заявку сразу.</p>
+        </div>
+
+        <div class="receipt">
+          <div class="receipt__rows" id="receipt-rows"></div>
+          <div class="pay">
+            <div class="pay__qr">
+              <img id="qr-img" src="assets/kaspi-qr-placeholder.svg" alt="QR-код для оплаты в Kaspi">
+            </div>
+            <div>
+              <div class="pay__title">Оплата в Kaspi</div>
+              <p class="pay__text">
+                Откройте Kaspi.kz → «Платежи» → сканер QR и переведите сумму за месяц.
+                В назначении укажите имя и группу.
+              </p>
+              <div class="pay__amount mono" id="pay-amount">—</div>
+              <div class="pay__note" id="pay-note">Получатель: —</div>
+              <div id="placeholder-badge" class="badge" hidden>демо-QR · заменить на свой</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="confirm__actions">
+          <a class="btn btn--primary" id="wa-link" href="#" target="_blank" rel="noopener">Написать тренеру в WhatsApp</a>
+          <button class="btn btn--ghost" id="ics-btn" type="button">Добавить в календарь</button>
+          <button class="btn btn--ghost" id="again-btn" type="button">Записаться ещё раз</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Оплата ──────────────────────────────────────────────────────── -->
+  <section class="section section--tight" id="payment">
+    <div class="wrap">
+      <div class="payment reveal">
+        <div>
+          <span class="eyebrow">Оплата</span>
+          <h2>Kaspi QR вместо кассы</h2>
+          <p>Никаких карт и реквизитов на сайте: деньги идут напрямую тренеру, а вы видите подтверждение сразу после записи.</p>
+          <ul class="plist">
+            <li><span class="pn">1</span><span><b>Записались</b> — на экране появился QR тренера и сумма за месяц.</span></li>
+            <li><span class="pn">2</span><span><b>Перевели в Kaspi</b> — сканер QR в приложении, сумма подставится сама.</span></li>
+            <li><span class="pn">3</span><span><b>Прислали чек</b> в WhatsApp — тренер отметит оплату и пришлёт адрес бассейна.</span></li>
+          </ul>
+        </div>
+        <div class="paycard">
+          <img id="paycard-qr" src="assets/kaspi-qr-placeholder.svg" alt="Пример QR-кода тренера">
+          <div class="paycard__row"><span>Kaspi · перевод по QR</span><b id="paycard-holder">—</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ── Подвал ─────────────────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="#top">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="9" stroke="rgba(255,255,255,.22)"/>
+            <path d="M7 11.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round"/>
+            <path d="M7 16.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+            <path d="M7 21.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".28"/>
+          </svg>
+          <span id="brand-name-2">ГЛУБИНА</span>
+        </a>
+        <p class="footer__desc" id="footer-desc">Групповые тренировки по плаванию в Астане. Малые группы, техника и результат.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="#method">Как проходит</a></li>
+          <li><a href="#groups">Группы</a></li>
+          <li><a href="#booking">Расписание</a></li>
+          <li><a href="#payment">Оплата</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a id="footer-wa" href="#" target="_blank" rel="noopener">WhatsApp тренера</a></li>
+          <li><a id="footer-tel" href="tel:+77000000000">+7 700 000 00 00</a></li>
+          <li id="footer-venue">Астана · бассейн 25 м</li>
+          <li><a href="coach.html" style="color:var(--dim)">Панель тренера</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2027</span> ГЛУБИНА · <span id="footer-coach">Тренер</span></span>
+      <span>Запись и оплата — без посредников</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta is-hidden" id="sticky-cta">
+  <a href="#booking" class="btn btn--primary" id="sticky-btn">Записаться</a>
+</div>
+
+<noscript>
+  <div class="wrap" style="padding:40px 0;color:#93A6BF">
+    Для записи нужен JavaScript — он включён во всех современных браузерах.
+    Если сайт не работает, напишите тренеру в WhatsApp.
+  </div>
+</noscript>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/schedule.js"></script>
+<script src="js/store.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
