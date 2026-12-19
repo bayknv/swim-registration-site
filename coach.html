@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Панель тренера — ГЛУБИНА</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#05080F">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav is-scrolled">
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="9" stroke="rgba(255,255,255,.22)"/>
+        <path d="M7 11.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round"/>
+        <path d="M7 16.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+        <path d="M7 21.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".28"/>
+      </svg>
+      <span style="letter-spacing:.02em;font-weight:500;font-size:13px;color:var(--muted)">панель тренера</span>
+    </a>
+    <div class="nav__cta">
+      <a class="btn btn--ghost btn--sm" href="index.html">На сайт</a>
+    </div>
+  </div>
+</header>
+
+<!-- ── Вход ───────────────────────────────────────────────────────────── -->
+<section class="gate" id="gate">
+  <div class="gate__card">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="9" stroke="rgba(255,255,255,.22)"/>
+        <path d="M7 11.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round"/>
+        <path d="M7 16.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+        <path d="M7 21.5c2.5-2 5-2 7.5 0s5 2 7.5 0" stroke="#37E5C6" stroke-width="2" stroke-linecap="round" opacity=".28"/>
+      </svg>
+      <span id="gate-brand">ГЛУБИНА</span>
+    </a>
+    <h1>Панель тренера</h1>
+    <p>Заявки на тренировки. Доступ по паролю — он записан в README, раздел 3.</p>
+    <form class="form" id="gate-form">
+      <div class="field">
+        <label for="pass">Пароль</label>
+        <input class="input" id="pass" type="password" autocomplete="current-password" placeholder="••••••••">
+        <div class="err" id="pass-err">Неверный пароль.</div>
+      </div>
+      <button class="btn btn--primary btn--wide" type="submit">Войти</button>
+      <a href="index.html" style="text-align:center;font-size:13px;color:var(--dim)">← Вернуться на сайт</a>
+    </form>
+  </div>
+</section>
+
+<!-- ── Заявки ─────────────────────────────────────────────────────────── -->
+<div class="dash" id="dash" hidden>
+  <div class="wrap">
+    <div class="dash__head">
+      <div>
+        <h1>Заявки на тренировки</h1>
+        <p id="dash-sub">Всего 0 · обновлено только что</p>
+      </div>
+      <div class="dash__tools">
+        <button class="btn btn--primary btn--sm" id="export-btn">Скачать CSV</button>
+        <button class="btn btn--ghost btn--sm" id="refresh-btn">Обновить</button>
+        <button class="btn btn--ghost btn--sm" id="logout-btn">Выйти</button>
+      </div>
+    </div>
+
+    <div class="demo-note">
+      <span aria-hidden="true">●</span>
+      <span>Демо-режим: заявки хранятся в этом браузере и только в нём. Заявка, отправленная
+      с телефона пловца, сюда не попадёт — для общей базы нужен сервер (см. README, раздел 5).</span>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="filters">
+      <select class="input" id="f-session" aria-label="Тренировка"></select>
+      <select class="input" id="f-group" aria-label="Группа"></select>
+      <input class="input" id="f-search" type="search" placeholder="Поиск по имени или телефону" aria-label="Поиск">
+    </div>
+
+    <div class="tbl-wrap">
+      <table class="tbl" id="tbl">
+        <thead>
+          <tr>
+            <th>Имя</th>
+            <th>Телефон</th>
+            <th>Тренировка</th>
+            <th>Группа</th>
+            <th>Комментарий</th>
+            <th>Оплата</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+      <div class="dash__empty" id="empty" hidden>
+        <b>Пока пусто</b>
+        Заявки появятся здесь, как только кто-то запишется через сайт.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/schedule.js"></script>
+<script src="js/store.js"></script>
+<script src="js/coach.js"></script>
+</body>
+</html>
